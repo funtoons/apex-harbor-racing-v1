@@ -1,0 +1,1 @@
+{"description":"APEX HARBOR: Night Circuit Championship — an original pseudo-3D canvas racing game.","name":"apex-harbor-racing-v1","private":true,"scripts":{"build":"node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
